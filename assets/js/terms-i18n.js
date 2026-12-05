@@ -6,7 +6,7 @@ const translations = {
     navBack: "Back to home",
     badge: "Legal",
     title: "Terms of Service",
-    lastUpdated: "Last updated: April 11, 2026",
+    lastUpdated: "Last updated: December 5, 2026",
     description:
       "By using uLearn, you agree to these terms. Please read them carefully before accessing the service.",
     s1Title: "1. Acceptance of Terms",
@@ -29,7 +29,7 @@ const translations = {
       "uLearn offers multiple subscription tiers (free, pro, and premium). Each tier includes different monthly usage limits for AI features, flashcard generation, and other tools. Current limits for each plan are described on the ",
     s4PricingLink: "pricing page",
     s4Text2:
-      "All billing and payment processing is handled exclusively by Lemon Squeezy. uLearn never sees or stores your payment card details. Paid plans renew automatically on a monthly or yearly basis depending on your chosen billing cycle, and Lemon Squeezy will notify you before any renewal.",
+      "All billing and payment processing is handled exclusively by Paddle. uLearn never sees or stores your payment card details. Paid plans renew automatically on a monthly or yearly basis depending on your chosen billing cycle. Where required by law, Paddle will email you a reminder before a renewal.",
     s4CalloutStrong: "No refunds.",
     s4Callout:
       "All purchases are final. We do not offer refunds for any reason, including partial months, unused usage limits, or plan changes. Please review the plan details before subscribing.",
@@ -87,7 +87,7 @@ const translations = {
     navBack: "Volver al inicio",
     badge: "Legal",
     title: "Términos de Servicio",
-    lastUpdated: "Última actualización: 11 de abril de 2026",
+    lastUpdated: "Última actualización: 5 de diciembre de 2026",
     description:
       "Al usar uLearn, aceptás estos términos. Por favor leelos con atención antes de acceder al servicio.",
     s1Title: "1. Aceptación de los Términos",
@@ -110,7 +110,7 @@ const translations = {
       "uLearn ofrece varios niveles de suscripción (gratis, pro y premium). Cada nivel incluye diferentes límites de uso mensual para las funciones de IA, generación de tarjetas y otras herramientas. Los límites actuales de cada plan están descritos en la ",
     s4PricingLink: "página de precios",
     s4Text2:
-      "Toda la facturación y el procesamiento de pagos está gestionado exclusivamente por Lemon Squeezy. uLearn nunca ve ni almacena los datos de tu tarjeta de pago. Los planes pagos se renuevan automáticamente de forma mensual o anual según el ciclo de facturación que hayas elegido, y Lemon Squeezy te notificará antes de cualquier renovación.",
+      "Toda la facturación y el procesamiento de pagos está gestionado exclusivamente por Paddle. uLearn nunca ve ni almacena los datos de tu tarjeta de pago. Los planes pagos se renuevan automáticamente de forma mensual o anual según el ciclo de facturación que hayas elegido. Cuando la ley lo exija, Paddle te enviará un recordatorio por email antes de la renovación.",
     s4CalloutStrong: "Sin reembolsos.",
     s4Callout:
       "Todas las compras son definitivas. No ofrecemos reembolsos por ningún motivo, incluyendo meses parciales, límites de uso no utilizados o cambios de plan. Por favor revisá los detalles del plan antes de suscribirte.",
@@ -168,7 +168,7 @@ const translations = {
     navBack: "Retour à l'accueil",
     badge: "Légal",
     title: "Conditions d'Utilisation",
-    lastUpdated: "Dernière mise à jour : 11 avril 2026",
+    lastUpdated: "Dernière mise à jour : 5 décembre 2026",
     description:
       "En utilisant uLearn, vous acceptez ces conditions. Veuillez les lire attentivement avant d'accéder au service.",
     s1Title: "1. Acceptation des Conditions",
@@ -191,7 +191,7 @@ const translations = {
       "uLearn propose plusieurs niveaux d'abonnement (gratuit, pro et premium). Chaque niveau inclut des limites d'utilisation mensuelle différentes pour les fonctionnalités IA, la génération de cartes et d'autres outils. Les limites actuelles de chaque plan sont décrites sur la ",
     s4PricingLink: "page de tarification",
     s4Text2:
-      "Toute la facturation et le traitement des paiements sont gérés exclusivement par Lemon Squeezy. uLearn ne voit ni ne stocke jamais les détails de votre carte de paiement. Les plans payants se renouvellent automatiquement mensuellement ou annuellement selon le cycle de facturation choisi, et Lemon Squeezy vous notifiera avant tout renouvellement.",
+      "Toute la facturation et le traitement des paiements sont gérés exclusivement par Paddle. uLearn ne voit ni ne stocke jamais les détails de votre carte de paiement. Les plans payants se renouvellent automatiquement mensuellement ou annuellement selon le cycle de facturation choisi. Lorsque la loi l'exige, Paddle vous enverra un rappel par e-mail avant le renouvellement.",
     s4CalloutStrong: "Aucun remboursement.",
     s4Callout:
       "Tous les achats sont définitifs. Nous n'offrons pas de remboursements pour quelque raison que ce soit, y compris les mois partiels, les limites d'utilisation non utilisées ou les changements de plan. Veuillez vérifier les détails du plan avant de vous abonner.",
@@ -250,7 +250,7 @@ const translations = {
     navBack: "Torna alla home",
     badge: "Legale",
     title: "Termini di Servizio",
-    lastUpdated: "Ultimo aggiornamento: 11 aprile 2026",
+    lastUpdated: "Ultimo aggiornamento: 5 dicembre 2026",
     description:
       "Utilizzando uLearn, accetti questi termini. Ti preghiamo di leggerli attentamente prima di accedere al servizio.",
     s1Title: "1. Accettazione dei Termini",
@@ -273,7 +273,7 @@ const translations = {
       "uLearn offre più livelli di abbonamento (gratuito, pro e premium). Ogni livello include diversi limiti di utilizzo mensile per le funzionalità AI, la generazione di schede e altri strumenti. I limiti attuali per ogni piano sono descritti nella ",
     s4PricingLink: "pagina dei prezzi",
     s4Text2:
-      "Tutta la fatturazione e l'elaborazione dei pagamenti è gestita esclusivamente da Lemon Squeezy. uLearn non vede né memorizza mai i dettagli della tua carta di pagamento. I piani a pagamento si rinnovano automaticamente mensilmente o annualmente in base al ciclo di fatturazione scelto, e Lemon Squeezy ti notificherà prima di ogni rinnovo.",
+      "Tutta la fatturazione e l'elaborazione dei pagamenti è gestita esclusivamente da Paddle. uLearn non vede né memorizza mai i dettagli della tua carta di pagamento. I piani a pagamento si rinnovano automaticamente mensilmente o annualmente in base al ciclo di fatturazione scelto. Ove richiesto dalla legge, Paddle ti invierà un promemoria via email prima del rinnovo.",
     s4CalloutStrong: "Nessun rimborso.",
     s4Callout:
       "Tutti gli acquisti sono definitivi. Non offriamo rimborsi per nessun motivo, inclusi mesi parziali, limiti di utilizzo non utilizzati o cambi di piano. Ti preghiamo di controllare i dettagli del piano prima di abbonarti.",
