@@ -22,6 +22,7 @@ make clean-i18n-dev   # Remove lang subdirs
 | `pricing.html` | Pricing page | When web server paused or direct nginx route |
 | `privacy.html` | Privacy Policy | Static legal page |
 | `terms.html` | Terms of Service | Static legal page |
+| `refund.html` | Refund Policy | Static legal page |
 | `contact.html` | Contact page | Static support page |
 
 ## Architecture
@@ -49,6 +50,7 @@ html/                 # Source HTML files
 ├── pricing.html
 ├── privacy.html
 ├── terms.html
+├── refund.html
 └── contact.html
 
 assets/
@@ -67,6 +69,7 @@ assets/
     ├── pricing-i18n.js
     ├── privacy-i18n.js
     ├── terms-i18n.js
+    ├── refund-i18n.js
     └── contact-i18n.js
 
 {en,es,fr,it}/        # Language subdirs (symlinks to html/ for i18n URL routing)

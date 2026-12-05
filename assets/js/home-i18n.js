@@ -128,6 +128,7 @@ const translations = {
     footerCopy: "© 2025 uLearn. All rights reserved.",
     footerPrivacy: "Privacy Policy",
     footerTerms: "Terms of Service",
+    footerRefunds: "Refund Policy",
     footerContact: "Contact",
   },
   es: {
@@ -261,6 +262,7 @@ const translations = {
     footerCopy: "© 2025 uLearn. Todos los derechos reservados.",
     footerPrivacy: "Política de Privacidad",
     footerTerms: "Términos de Servicio",
+    footerRefunds: "Política de Reembolsos",
     footerContact: "Contacto",
   },
   fr: {
@@ -394,6 +396,7 @@ const translations = {
     footerCopy: "© 2025 uLearn. Tous droits réservés.",
     footerPrivacy: "Politique de Confidentialité",
     footerTerms: "Conditions d'Utilisation",
+    footerRefunds: "Politique de Remboursement",
     footerContact: "Contact",
   },
   it: {
@@ -527,6 +530,7 @@ const translations = {
     footerCopy: "© 2025 uLearn. Tutti i diritti riservati.",
     footerPrivacy: "Informativa sulla Privacy",
     footerTerms: "Termini di Servizio",
+    footerRefunds: "Politica di Rimborso",
     footerContact: "Contatto",
   },
 };

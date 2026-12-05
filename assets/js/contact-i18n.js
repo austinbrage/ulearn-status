@@ -14,6 +14,7 @@ const translations = {
       "Follow for updates, announcements, and the occasional language learning tip.",
     footerPrivacy: "Privacy Policy",
     footerTerms: "Terms of Service",
+    footerRefunds: "Refund Policy",
     footerHome: "Home",
   },
   es: {
@@ -31,6 +32,7 @@ const translations = {
       "Seguinos para actualizaciones, anuncios y algún que otro consejo para aprender idiomas.",
     footerPrivacy: "Política de Privacidad",
     footerTerms: "Términos de Servicio",
+    footerRefunds: "Política de Reembolsos",
     footerHome: "Inicio",
   },
   fr: {
@@ -48,6 +50,7 @@ const translations = {
       "Suivez-nous pour les mises à jour, les annonces et quelques conseils pour apprendre les langues.",
     footerPrivacy: "Politique de Confidentialité",
     footerTerms: "Conditions d'Utilisation",
+    footerRefunds: "Politique de Remboursement",
     footerHome: "Accueil",
   },
   it: {
@@ -65,6 +68,7 @@ const translations = {
       "Seguici per aggiornamenti, annunci e qualche consiglio per imparare le lingue.",
     footerPrivacy: "Informativa sulla Privacy",
     footerTerms: "Termini di Servizio",
+    footerRefunds: "Politica di Rimborso",
     footerHome: "Home",
   },
 };

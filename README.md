@@ -48,6 +48,10 @@ Terms of Service page. Same structure as the privacy page — purely static, min
 
 Styles live in `assets/css/terms.css`, translations in `assets/js/terms-i18n.js`. Supports `en`, `es`, `fr`, `it`.
 
+### `refund.html`
+
+Refund Policy page. Same structure and styles as the terms page (`assets/css/terms.css`), translations in `assets/js/refund-i18n.js`. Supports `en`, `es`, `fr`, `it`.
+
 ### `contact.html`
 
 Contact page. Purely static — two cards (email and Twitter/X) with links, minimal nav matching the legal layout.
@@ -97,6 +101,9 @@ location @on_502 {
     }
     if ($request_uri ~* "^(/[a-z]{2})?/legal/terms-of-service$") {
         set $page html/terms.html;
+    }
+    if ($request_uri ~* "^(/[a-z]{2})?/legal/refund-policy$") {
+        set $page html/refund.html;
     }
     if ($request_uri ~* "^(/[a-z]{2})?/home/contact$") {
         set $page html/contact.html;

@@ -106,6 +106,7 @@ const translations = {
       "If you have any questions about this Privacy Policy or wish to exercise your rights, please contact us at:",
     s13Location: "Buenos Aires, Argentina",
     footerTerms: "Terms of Service",
+    footerRefunds: "Refund Policy",
     footerHome: "Home",
   },
   es: {
@@ -220,6 +221,7 @@ const translations = {
       "Si tenés alguna pregunta sobre esta Política de Privacidad o querés ejercer tus derechos, contactanos en:",
     s13Location: "Buenos Aires, Argentina",
     footerTerms: "Términos de Servicio",
+    footerRefunds: "Política de Reembolsos",
     footerHome: "Inicio",
   },
   fr: {
@@ -337,6 +339,7 @@ const translations = {
       "Si vous avez des questions concernant cette Politique de Confidentialité ou souhaitez exercer vos droits, veuillez nous contacter à :",
     s13Location: "Buenos Aires, Argentine",
     footerTerms: "Conditions d'Utilisation",
+    footerRefunds: "Politique de Remboursement",
     footerHome: "Accueil",
   },
   it: {
@@ -450,6 +453,7 @@ const translations = {
       "Se hai domande su questa Informativa sulla Privacy o desideri esercitare i tuoi diritti, contattaci a:",
     s13Location: "Buenos Aires, Argentina",
     footerTerms: "Termini di Servizio",
+    footerRefunds: "Politica di Rimborso",
     footerHome: "Home",
   },
 };

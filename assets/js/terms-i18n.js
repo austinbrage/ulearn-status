@@ -30,9 +30,10 @@ const translations = {
     s4PricingLink: "pricing page",
     s4Text2:
       "All billing and payment processing is handled exclusively by Paddle. uLearn never sees or stores your payment card details. Paid plans renew automatically on a monthly or yearly basis depending on your chosen billing cycle. Where required by law, Paddle will email you a reminder before a renewal.",
-    s4CalloutStrong: "No refunds.",
+    s4CalloutStrong: "14-day refunds.",
     s4Callout:
-      "All purchases are final. We do not offer refunds for any reason, including partial months, unused usage limits, or plan changes. Please review the plan details before subscribing.",
+      "You can request a full refund within 14 days of any payment. After that, payments are non-refundable, including partial months, unused usage limits, and plan changes. Details in our ",
+    s4RefundLink: "Refund Policy",
     s4Text3:
       "If your subscription expires or is cancelled, your account is automatically downgraded to the free plan at the end of your current billing period. Your flashcards and data are not deleted — only your access level changes.",
     s5Title: "5. User Content & Ownership",
@@ -58,7 +59,7 @@ const translations = {
     s8Text1:
       "You may delete your account at any time from the Settings page. Deletion is permanent — all your flashcards, collections, and account data are immediately and irreversibly removed from our systems.",
     s8Text2:
-      "We may also suspend or delete accounts that engage in the prohibited activities described in Section 6. In such cases, no refund will be issued for any remaining subscription period.",
+      "We may also suspend or delete accounts that engage in the prohibited activities described in Section 6. In such cases, remaining subscription time is not refunded, except as provided in the Refund Policy or required by law.",
     s9Title: "9. Disclaimer of Warranties",
     s9Text1:
       'uLearn is provided "as is" and "as available" without warranties of any kind, either express or implied. We do not guarantee that the service will be uninterrupted, error-free, or free of harmful components.',
@@ -78,6 +79,7 @@ const translations = {
     s12Text: "If you have any questions about these Terms, please reach out:",
     s12Location: "Buenos Aires, Argentina",
     footerPrivacy: "Privacy Policy",
+    footerRefunds: "Refund Policy",
     footerHome: "Home",
   },
   es: {
@@ -111,9 +113,10 @@ const translations = {
     s4PricingLink: "página de precios",
     s4Text2:
       "Toda la facturación y el procesamiento de pagos está gestionado exclusivamente por Paddle. uLearn nunca ve ni almacena los datos de tu tarjeta de pago. Los planes pagos se renuevan automáticamente de forma mensual o anual según el ciclo de facturación que hayas elegido. Cuando la ley lo exija, Paddle te enviará un recordatorio por email antes de la renovación.",
-    s4CalloutStrong: "Sin reembolsos.",
+    s4CalloutStrong: "Reembolsos de 14 días.",
     s4Callout:
-      "Todas las compras son definitivas. No ofrecemos reembolsos por ningún motivo, incluyendo meses parciales, límites de uso no utilizados o cambios de plan. Por favor revisá los detalles del plan antes de suscribirte.",
+      "Podés pedir el reembolso total dentro de los 14 días de cualquier pago. Después de ese plazo, los pagos no son reembolsables, incluyendo meses parciales, límites de uso no utilizados y cambios de plan. Más detalles en nuestra ",
+    s4RefundLink: "Política de Reembolsos",
     s4Text3:
       "Si tu suscripción vence o se cancela, tu cuenta se baja automáticamente al plan gratuito al final del período de facturación actual. Tus tarjetas y datos no se eliminan — solo cambia tu nivel de acceso.",
     s5Title: "5. Contenido del Usuario y Propiedad",
@@ -139,7 +142,7 @@ const translations = {
     s8Text1:
       "Podés eliminar tu cuenta en cualquier momento desde la página de Configuración. La eliminación es permanente — todas tus tarjetas, colecciones y datos de cuenta se eliminan de forma inmediata e irreversible de nuestros sistemas.",
     s8Text2:
-      "También podemos suspender o eliminar cuentas que realicen las actividades prohibidas descritas en la Sección 6. En esos casos, no se emitirá reembolso por ningún período de suscripción restante.",
+      "También podemos suspender o eliminar cuentas que realicen las actividades prohibidas descritas en la Sección 6. En esos casos, el tiempo de suscripción restante no se reembolsa, salvo lo previsto en la Política de Reembolsos o exigido por la ley.",
     s9Title: "9. Exclusión de Garantías",
     s9Text1:
       'uLearn se brinda "tal cual" y "según disponibilidad" sin garantías de ningún tipo, ya sean expresas o implícitas. No garantizamos que el servicio sea ininterrumpido, libre de errores o libre de componentes dañinos.',
@@ -159,6 +162,7 @@ const translations = {
     s12Text: "Si tenés alguna pregunta sobre estos Términos, contactanos:",
     s12Location: "Buenos Aires, Argentina",
     footerPrivacy: "Política de Privacidad",
+    footerRefunds: "Política de Reembolsos",
     footerHome: "Inicio",
   },
   fr: {
@@ -192,9 +196,10 @@ const translations = {
     s4PricingLink: "page de tarification",
     s4Text2:
       "Toute la facturation et le traitement des paiements sont gérés exclusivement par Paddle. uLearn ne voit ni ne stocke jamais les détails de votre carte de paiement. Les plans payants se renouvellent automatiquement mensuellement ou annuellement selon le cycle de facturation choisi. Lorsque la loi l'exige, Paddle vous enverra un rappel par e-mail avant le renouvellement.",
-    s4CalloutStrong: "Aucun remboursement.",
+    s4CalloutStrong: "Remboursement sous 14 jours.",
     s4Callout:
-      "Tous les achats sont définitifs. Nous n'offrons pas de remboursements pour quelque raison que ce soit, y compris les mois partiels, les limites d'utilisation non utilisées ou les changements de plan. Veuillez vérifier les détails du plan avant de vous abonner.",
+      "Vous pouvez demander un remboursement intégral dans les 14 jours suivant tout paiement. Passé ce délai, les paiements ne sont pas remboursables, y compris les mois partiels, les limites d'utilisation non utilisées et les changements de plan. Détails dans notre ",
+    s4RefundLink: "Politique de Remboursement",
     s4Text3:
       "Si votre abonnement expire ou est annulé, votre compte est automatiquement rétrogradé au plan gratuit à la fin de votre période de facturation en cours. Vos cartes et données ne sont pas supprimées — seul votre niveau d'accès change.",
     s5Title: "5. Contenu Utilisateur et Propriété",
@@ -220,7 +225,7 @@ const translations = {
     s8Text1:
       "Vous pouvez supprimer votre compte à tout moment depuis la page Paramètres. La suppression est permanente — toutes vos cartes, collections et données de compte sont immédiatement et irrémédiablement supprimées de nos systèmes.",
     s8Text2:
-      "Nous pouvons également suspendre ou supprimer des comptes qui se livrent aux activités interdites décrites à la Section 6. Dans ces cas, aucun remboursement ne sera émis pour toute période d'abonnement restante.",
+      "Nous pouvons également suspendre ou supprimer des comptes qui se livrent aux activités interdites décrites à la Section 6. Dans ces cas, la période d'abonnement restante n'est pas remboursée, sauf disposition de la Politique de Remboursement ou obligation légale.",
     s9Title: "9. Exclusion de Garanties",
     s9Text1:
       'uLearn est fourni "tel quel" et "selon disponibilité" sans garanties d\'aucune sorte, expresses ou implicites. Nous ne garantissons pas que le service sera ininterrompu, sans erreur ou exempt de composants nuisibles.',
@@ -241,6 +246,7 @@ const translations = {
       "Si vous avez des questions concernant ces Conditions, veuillez nous contacter :",
     s12Location: "Buenos Aires, Argentine",
     footerPrivacy: "Politique de Confidentialité",
+    footerRefunds: "Politique de Remboursement",
     footerHome: "Accueil",
   },
   it: {
@@ -274,9 +280,10 @@ const translations = {
     s4PricingLink: "pagina dei prezzi",
     s4Text2:
       "Tutta la fatturazione e l'elaborazione dei pagamenti è gestita esclusivamente da Paddle. uLearn non vede né memorizza mai i dettagli della tua carta di pagamento. I piani a pagamento si rinnovano automaticamente mensilmente o annualmente in base al ciclo di fatturazione scelto. Ove richiesto dalla legge, Paddle ti invierà un promemoria via email prima del rinnovo.",
-    s4CalloutStrong: "Nessun rimborso.",
+    s4CalloutStrong: "Rimborsi entro 14 giorni.",
     s4Callout:
-      "Tutti gli acquisti sono definitivi. Non offriamo rimborsi per nessun motivo, inclusi mesi parziali, limiti di utilizzo non utilizzati o cambi di piano. Ti preghiamo di controllare i dettagli del piano prima di abbonarti.",
+      "Puoi richiedere il rimborso completo entro 14 giorni da qualsiasi pagamento. Dopo tale termine, i pagamenti non sono rimborsabili, inclusi mesi parziali, limiti di utilizzo non utilizzati e cambi di piano. Dettagli nella nostra ",
+    s4RefundLink: "Politica di Rimborso",
     s4Text3:
       "Se il tuo abbonamento scade o viene annullato, il tuo account viene automaticamente retrocesso al piano gratuito al termine del periodo di fatturazione corrente. Le tue schede e i tuoi dati non vengono eliminati — cambia solo il tuo livello di accesso.",
     s5Title: "5. Contenuto dell'Utente e Proprietà",
@@ -302,7 +309,7 @@ const translations = {
     s8Text1:
       "Puoi eliminare il tuo account in qualsiasi momento dalla pagina Impostazioni. L'eliminazione è permanente — tutte le tue schede, collezioni e dati dell'account vengono rimossi immediatamente e irreversibilmente dai nostri sistemi.",
     s8Text2:
-      "Possiamo anche sospendere o eliminare account che si impegnano nelle attività vietate descritte nella Sezione 6. In tali casi, non verrà emesso alcun rimborso per eventuali periodi di abbonamento residui.",
+      "Possiamo anche sospendere o eliminare account che si impegnano nelle attività vietate descritte nella Sezione 6. In tali casi, il periodo di abbonamento residuo non viene rimborsato, salvo quanto previsto dalla Politica di Rimborso o richiesto dalla legge.",
     s9Title: "9. Esclusione di Garanzie",
     s9Text1:
       'uLearn viene fornito "così com\'è" e "secondo disponibilità" senza garanzie di alcun tipo, espresse o implicite. Non garantiamo che il servizio sarà ininterrotto, privo di errori o privo di componenti dannosi.',
@@ -322,6 +329,7 @@ const translations = {
     s12Text: "Se hai domande su questi Termini, contattaci:",
     s12Location: "Buenos Aires, Argentina",
     footerPrivacy: "Informativa sulla Privacy",
+    footerRefunds: "Politica di Rimborso",
     footerHome: "Home",
   },
 };

@@ -21,6 +21,7 @@ setup-i18n-dev: ## Create lang subdirs with symlinks for i18n testing (e.g. /es/
 		ln -sf ../html/pricing.html $$lang/pricing.html; \
 		ln -sf ../html/privacy.html $$lang/privacy.html; \
 		ln -sf ../html/terms.html $$lang/terms.html; \
+		ln -sf ../html/refund.html $$lang/refund.html; \
 		ln -sf ../html/contact.html $$lang/contact.html; \
 	done
 	@echo "Ready. Run 'make serve' then open e.g. http://localhost:3001/es/downtime.html"
