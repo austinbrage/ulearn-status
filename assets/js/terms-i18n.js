@@ -6,7 +6,7 @@ const translations = {
     navBack: "Back to home",
     badge: "Legal",
     title: "Terms of Service",
-    lastUpdated: "Last updated: December 5, 2026",
+    lastUpdated: "Last updated: December 17, 2026",
     description:
       "By using uLearn, you agree to these terms. Please read them carefully before accessing the service.",
     s1Title: "1. Acceptance of Terms",
@@ -29,7 +29,7 @@ const translations = {
       "uLearn offers multiple subscription tiers (free, pro, and premium). Each tier includes different monthly usage limits for AI features, flashcard generation, and other tools. Current limits for each plan are described on the ",
     s4PricingLink: "pricing page",
     s4Text2:
-      "All billing and payment processing is handled exclusively by Paddle. uLearn never sees or stores your payment card details. Paid plans renew automatically on a monthly or yearly basis depending on your chosen billing cycle. Where required by law, Paddle will email you a reminder before a renewal.",
+      "All billing and payment processing is handled exclusively by our payment provider, which acts as merchant of record. uLearn never sees or stores your payment card details. Paid plans renew automatically on a monthly or yearly basis depending on your chosen billing cycle. Where required by law, our payment provider will email you a reminder before a renewal.",
     s4CalloutStrong: "14-day refunds.",
     s4Callout:
       "You can request a full refund within 14 days of any payment. After that, payments are non-refundable, including partial months, unused usage limits, and plan changes. Details in our ",
@@ -89,7 +89,7 @@ const translations = {
     navBack: "Volver al inicio",
     badge: "Legal",
     title: "Términos de Servicio",
-    lastUpdated: "Última actualización: 5 de diciembre de 2026",
+    lastUpdated: "Última actualización: 17 de diciembre de 2026",
     description:
       "Al usar uLearn, aceptás estos términos. Por favor leelos con atención antes de acceder al servicio.",
     s1Title: "1. Aceptación de los Términos",
@@ -112,7 +112,7 @@ const translations = {
       "uLearn ofrece varios niveles de suscripción (gratis, pro y premium). Cada nivel incluye diferentes límites de uso mensual para las funciones de IA, generación de tarjetas y otras herramientas. Los límites actuales de cada plan están descritos en la ",
     s4PricingLink: "página de precios",
     s4Text2:
-      "Toda la facturación y el procesamiento de pagos está gestionado exclusivamente por Paddle. uLearn nunca ve ni almacena los datos de tu tarjeta de pago. Los planes pagos se renuevan automáticamente de forma mensual o anual según el ciclo de facturación que hayas elegido. Cuando la ley lo exija, Paddle te enviará un recordatorio por email antes de la renovación.",
+      "Toda la facturación y el procesamiento de pagos está gestionado exclusivamente por nuestro proveedor de pagos, que actúa como vendedor registrado. uLearn nunca ve ni almacena los datos de tu tarjeta de pago. Los planes pagos se renuevan automáticamente de forma mensual o anual según el ciclo de facturación que hayas elegido. Cuando la ley lo exija, nuestro proveedor de pagos te enviará un recordatorio por email antes de la renovación.",
     s4CalloutStrong: "Reembolsos de 14 días.",
     s4Callout:
       "Podés pedir el reembolso total dentro de los 14 días de cualquier pago. Después de ese plazo, los pagos no son reembolsables, incluyendo meses parciales, límites de uso no utilizados y cambios de plan. Más detalles en nuestra ",
@@ -172,7 +172,7 @@ const translations = {
     navBack: "Retour à l'accueil",
     badge: "Légal",
     title: "Conditions d'Utilisation",
-    lastUpdated: "Dernière mise à jour : 5 décembre 2026",
+    lastUpdated: "Dernière mise à jour : 17 décembre 2026",
     description:
       "En utilisant uLearn, vous acceptez ces conditions. Veuillez les lire attentivement avant d'accéder au service.",
     s1Title: "1. Acceptation des Conditions",
@@ -195,7 +195,7 @@ const translations = {
       "uLearn propose plusieurs niveaux d'abonnement (gratuit, pro et premium). Chaque niveau inclut des limites d'utilisation mensuelle différentes pour les fonctionnalités IA, la génération de cartes et d'autres outils. Les limites actuelles de chaque plan sont décrites sur la ",
     s4PricingLink: "page de tarification",
     s4Text2:
-      "Toute la facturation et le traitement des paiements sont gérés exclusivement par Paddle. uLearn ne voit ni ne stocke jamais les détails de votre carte de paiement. Les plans payants se renouvellent automatiquement mensuellement ou annuellement selon le cycle de facturation choisi. Lorsque la loi l'exige, Paddle vous enverra un rappel par e-mail avant le renouvellement.",
+      "Toute la facturation et le traitement des paiements sont gérés exclusivement par notre prestataire de paiement, qui agit en tant que vendeur officiel. uLearn ne voit ni ne stocke jamais les détails de votre carte de paiement. Les plans payants se renouvellent automatiquement mensuellement ou annuellement selon le cycle de facturation choisi. Lorsque la loi l'exige, notre prestataire de paiement vous enverra un rappel par e-mail avant le renouvellement.",
     s4CalloutStrong: "Remboursement sous 14 jours.",
     s4Callout:
       "Vous pouvez demander un remboursement intégral dans les 14 jours suivant tout paiement. Passé ce délai, les paiements ne sont pas remboursables, y compris les mois partiels, les limites d'utilisation non utilisées et les changements de plan. Détails dans notre ",
@@ -256,7 +256,7 @@ const translations = {
     navBack: "Torna alla home",
     badge: "Legale",
     title: "Termini di Servizio",
-    lastUpdated: "Ultimo aggiornamento: 5 dicembre 2026",
+    lastUpdated: "Ultimo aggiornamento: 17 dicembre 2026",
     description:
       "Utilizzando uLearn, accetti questi termini. Ti preghiamo di leggerli attentamente prima di accedere al servizio.",
     s1Title: "1. Accettazione dei Termini",
@@ -279,7 +279,7 @@ const translations = {
       "uLearn offre più livelli di abbonamento (gratuito, pro e premium). Ogni livello include diversi limiti di utilizzo mensile per le funzionalità AI, la generazione di schede e altri strumenti. I limiti attuali per ogni piano sono descritti nella ",
     s4PricingLink: "pagina dei prezzi",
     s4Text2:
-      "Tutta la fatturazione e l'elaborazione dei pagamenti è gestita esclusivamente da Paddle. uLearn non vede né memorizza mai i dettagli della tua carta di pagamento. I piani a pagamento si rinnovano automaticamente mensilmente o annualmente in base al ciclo di fatturazione scelto. Ove richiesto dalla legge, Paddle ti invierà un promemoria via email prima del rinnovo.",
+      "Tutta la fatturazione e l'elaborazione dei pagamenti è gestita esclusivamente dal nostro fornitore di pagamenti, che agisce come venditore ufficiale. uLearn non vede né memorizza mai i dettagli della tua carta di pagamento. I piani a pagamento si rinnovano automaticamente mensilmente o annualmente in base al ciclo di fatturazione scelto. Ove richiesto dalla legge, il nostro fornitore di pagamenti ti invierà un promemoria via email prima del rinnovo.",
     s4CalloutStrong: "Rimborsi entro 14 giorni.",
     s4Callout:
       "Puoi richiedere il rimborso completo entro 14 giorni da qualsiasi pagamento. Dopo tale termine, i pagamenti non sono rimborsabili, inclusi mesi parziali, limiti di utilizzo non utilizzati e cambi di piano. Dettagli nella nostra ",

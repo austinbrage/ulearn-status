@@ -6,7 +6,7 @@ const translations = {
     navBack: "Back to home",
     badge: "Legal",
     title: "Privacy Policy",
-    lastUpdated: "Last updated: December 5, 2026",
+    lastUpdated: "Last updated: December 17, 2026",
     description:
       "This policy explains what data uLearn collects, how it is used, and the rights you have over your information.",
     s1Title: "1. Introduction",
@@ -24,7 +24,7 @@ const translations = {
       "flashcards and collections you create are stored in our database so you can access them across sessions.",
     s2SubscriptionLabel: "Subscription data",
     s2SubscriptionText:
-      "if you subscribe, we store your Paddle customer ID, subscription ID, plan type (free, pro, premium), and subscription status. We never see or store your payment card details — all payment processing is handled exclusively by Paddle.",
+      "if you subscribe, we store your payment provider customer ID, subscription ID, plan type (free, pro, premium), and subscription status. We never see or store your payment card details — all payment processing is handled exclusively by our payment provider.",
     s2CookieLabel: "Session cookie",
     s2CookieText:
       "a single cookie is used to keep you authenticated. We do not use tracking, advertising, or analytics cookies.",
@@ -61,6 +61,7 @@ const translations = {
     s6OpenaiPurpose: "Video chat search: processes your questions to find the relevant parts of a video",
     s6GeminiPurpose: "AI features (tutor, card generation, assistant)",
     s6PaddlePurpose: "Payment processing and subscription management",
+    s6PaymentProvider: "Payment provider",
     s6Footer:
       "We encourage you to review the privacy policies of these providers. We are not responsible for their data practices.",
     s7Title: "7. Cookies",
@@ -93,7 +94,7 @@ const translations = {
       "uLearn is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided us with their information, please contact us and we will delete it promptly.",
     s11Title: "11. International Data Transfers",
     s11Text1:
-      "uLearn is operated from Buenos Aires, Argentina. By using our service, your data may be transferred to and processed in countries other than your own — including the United States, where our third-party service providers (Amazon Web Services, Google, Microsoft, OpenAI, Groq, Paddle) operate.",
+      "uLearn is operated from Buenos Aires, Argentina. By using our service, your data may be transferred to and processed in countries other than your own — including the United States, where our third-party service providers (Amazon Web Services, Google, Microsoft, OpenAI, Groq, and our payment provider) operate.",
     s11Text2:
       "These transfers occur only as necessary to provide the service. We rely on our third-party providers' own compliance with applicable data protection frameworks for these transfers.",
     s12Title: "12. Changes to This Policy",
@@ -116,7 +117,7 @@ const translations = {
     navBack: "Volver al inicio",
     badge: "Legal",
     title: "Política de Privacidad",
-    lastUpdated: "Última actualización: 5 de diciembre de 2026",
+    lastUpdated: "Última actualización: 17 de diciembre de 2026",
     description:
       "Esta política explica qué datos recopila uLearn, cómo se usan y los derechos que tenés sobre tu información.",
     s1Title: "1. Introducción",
@@ -134,7 +135,7 @@ const translations = {
       "las tarjetas y colecciones que creás se almacenan en nuestra base de datos para que puedas acceder a ellas entre sesiones.",
     s2SubscriptionLabel: "Datos de suscripción",
     s2SubscriptionText:
-      "si te suscribís, almacenamos tu ID de cliente de Paddle, ID de suscripción, tipo de plan (free, pro, premium) y estado de suscripción. Nunca vemos ni almacenamos los datos de tu tarjeta de pago — todo el procesamiento de pagos es manejado exclusivamente por Paddle.",
+      "si te suscribís, almacenamos tu ID de cliente del proveedor de pagos, ID de suscripción, tipo de plan (free, pro, premium) y estado de suscripción. Nunca vemos ni almacenamos los datos de tu tarjeta de pago — todo el procesamiento de pagos es manejado exclusivamente por nuestro proveedor de pagos.",
     s2CookieLabel: "Cookie de sesión",
     s2CookieText:
       "se usa una única cookie para mantenerte autenticado. No usamos cookies de seguimiento, publicidad ni análisis.",
@@ -175,6 +176,7 @@ const translations = {
     s6GeminiPurpose:
       "Funciones de IA (tutor, generación de tarjetas, asistente)",
     s6PaddlePurpose: "Procesamiento de pagos y gestión de suscripciones",
+    s6PaymentProvider: "Proveedor de pagos",
     s6Footer:
       "Te recomendamos revisar las políticas de privacidad de estos proveedores. No somos responsables de sus prácticas de datos.",
     s7Title: "7. Cookies",
@@ -208,7 +210,7 @@ const translations = {
       "uLearn no está dirigido a niños menores de 13 años. No recopilamos conscientemente información personal de menores de 13 años. Si creés que un menor de 13 años nos ha proporcionado su información, contactanos y la eliminaremos de inmediato.",
     s11Title: "11. Transferencias Internacionales de Datos",
     s11Text1:
-      "uLearn opera desde Buenos Aires, Argentina. Al usar nuestro servicio, tus datos pueden ser transferidos y procesados en países distintos al tuyo — incluyendo los Estados Unidos, donde operan nuestros proveedores externos (Amazon Web Services, Google, Microsoft, OpenAI, Groq, Paddle).",
+      "uLearn opera desde Buenos Aires, Argentina. Al usar nuestro servicio, tus datos pueden ser transferidos y procesados en países distintos al tuyo — incluyendo los Estados Unidos, donde operan nuestros proveedores externos (Amazon Web Services, Google, Microsoft, OpenAI, Groq y nuestro proveedor de pagos).",
     s11Text2:
       "Estas transferencias ocurren solo en la medida necesaria para brindar el servicio. Dependemos del cumplimiento propio de nuestros proveedores externos con los marcos de protección de datos aplicables.",
     s12Title: "12. Cambios en Esta Política",
@@ -231,7 +233,7 @@ const translations = {
     navBack: "Retour à l'accueil",
     badge: "Légal",
     title: "Politique de Confidentialité",
-    lastUpdated: "Dernière mise à jour : 5 décembre 2026",
+    lastUpdated: "Dernière mise à jour : 17 décembre 2026",
     description:
       "Cette politique explique quelles données uLearn collecte, comment elles sont utilisées, et les droits que vous avez sur vos informations.",
     s1Title: "1. Introduction",
@@ -250,7 +252,7 @@ const translations = {
       "les cartes et collections que vous créez sont stockées dans notre base de données afin que vous puissiez y accéder entre les sessions.",
     s2SubscriptionLabel: "Données d'abonnement",
     s2SubscriptionText:
-      "si vous vous abonnez, nous stockons votre ID client Paddle, l'ID d'abonnement, le type de plan (free, pro, premium) et le statut d'abonnement. Nous ne voyons ni ne stockons jamais vos données de carte de paiement — tout le traitement des paiements est géré exclusivement par Paddle.",
+      "si vous vous abonnez, nous stockons votre ID client du prestataire de paiement, l'ID d'abonnement, le type de plan (free, pro, premium) et le statut d'abonnement. Nous ne voyons ni ne stockons jamais vos données de carte de paiement — tout le traitement des paiements est géré exclusivement par notre prestataire de paiement.",
     s2CookieLabel: "Cookie de session",
     s2CookieText:
       "un seul cookie est utilisé pour vous maintenir authentifié. Nous n'utilisons pas de cookies de suivi, publicitaires ou analytiques.",
@@ -292,6 +294,7 @@ const translations = {
     s6GeminiPurpose:
       "Fonctionnalités IA (tuteur, génération de cartes, assistant)",
     s6PaddlePurpose: "Traitement des paiements et gestion des abonnements",
+    s6PaymentProvider: "Prestataire de paiement",
     s6Footer:
       "Nous vous encourageons à consulter les politiques de confidentialité de ces fournisseurs. Nous ne sommes pas responsables de leurs pratiques en matière de données.",
     s7Title: "7. Cookies",
@@ -326,7 +329,7 @@ const translations = {
       "uLearn n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons pas sciemment d'informations personnelles auprès d'enfants de moins de 13 ans. Si vous pensez qu'un enfant de moins de 13 ans nous a fourni ses informations, veuillez nous contacter et nous les supprimerons rapidement.",
     s11Title: "11. Transferts Internationaux de Données",
     s11Text1:
-      "uLearn est exploité depuis Buenos Aires, en Argentine. En utilisant notre service, vos données peuvent être transférées et traitées dans des pays autres que le vôtre — notamment les États-Unis, où opèrent nos fournisseurs tiers (Amazon Web Services, Google, Microsoft, OpenAI, Groq, Paddle).",
+      "uLearn est exploité depuis Buenos Aires, en Argentine. En utilisant notre service, vos données peuvent être transférées et traitées dans des pays autres que le vôtre — notamment les États-Unis, où opèrent nos fournisseurs tiers (Amazon Web Services, Google, Microsoft, OpenAI, Groq et notre prestataire de paiement).",
     s11Text2:
       "Ces transferts n'ont lieu que dans la mesure nécessaire pour fournir le service. Nous nous appuyons sur la conformité propre de nos fournisseurs tiers avec les cadres de protection des données applicables.",
     s12Title: "12. Modifications de Cette Politique",
@@ -349,7 +352,7 @@ const translations = {
     navBack: "Torna alla home",
     badge: "Legale",
     title: "Informativa sulla Privacy",
-    lastUpdated: "Ultimo aggiornamento: 5 dicembre 2026",
+    lastUpdated: "Ultimo aggiornamento: 17 dicembre 2026",
     description:
       "Questa informativa spiega quali dati raccoglie uLearn, come vengono utilizzati e i diritti che hai sulle tue informazioni.",
     s1Title: "1. Introduzione",
@@ -367,7 +370,7 @@ const translations = {
       "le schede e le collezioni che crei vengono memorizzate nel nostro database in modo che tu possa accedervi tra una sessione e l'altra.",
     s2SubscriptionLabel: "Dati di abbonamento",
     s2SubscriptionText:
-      "se ti abboni, memorizziamo il tuo ID cliente Paddle, l'ID abbonamento, il tipo di piano (free, pro, premium) e lo stato dell'abbonamento. Non vediamo né memorizziamo mai i tuoi dati della carta di pagamento — tutta l'elaborazione dei pagamenti è gestita esclusivamente da Paddle.",
+      "se ti abboni, memorizziamo il tuo ID cliente del fornitore di pagamenti, l'ID abbonamento, il tipo di piano (free, pro, premium) e lo stato dell'abbonamento. Non vediamo né memorizziamo mai i tuoi dati della carta di pagamento — tutta l'elaborazione dei pagamenti è gestita esclusivamente dal nostro fornitore di pagamenti.",
     s2CookieLabel: "Cookie di sessione",
     s2CookieText:
       "viene utilizzato un singolo cookie per mantenerti autenticato. Non utilizziamo cookie di tracciamento, pubblicitari o analitici.",
@@ -407,6 +410,7 @@ const translations = {
     s6OpenaiPurpose: "Ricerca nella chat video: elabora le tue domande per trovare le parti pertinenti di un video",
     s6GeminiPurpose: "Funzionalità IA (tutor, generazione schede, assistente)",
     s6PaddlePurpose: "Elaborazione dei pagamenti e gestione degli abbonamenti",
+    s6PaymentProvider: "Fornitore di pagamenti",
     s6Footer:
       "Ti incoraggiamo a consultare le politiche sulla privacy di questi provider. Non siamo responsabili delle loro pratiche sui dati.",
     s7Title: "7. Cookie",
@@ -440,7 +444,7 @@ const translations = {
       "uLearn non è rivolto a bambini di età inferiore ai 13 anni. Non raccogliamo consapevolmente informazioni personali da bambini di età inferiore ai 13 anni. Se ritieni che un bambino di età inferiore ai 13 anni ci abbia fornito le sue informazioni, contattaci e le elimineremo tempestivamente.",
     s11Title: "11. Trasferimenti Internazionali di Dati",
     s11Text1:
-      "uLearn è gestito da Buenos Aires, in Argentina. Utilizzando il nostro servizio, i tuoi dati potrebbero essere trasferiti ed elaborati in paesi diversi dal tuo — inclusi gli Stati Uniti, dove operano i nostri provider terzi (Amazon Web Services, Google, Microsoft, OpenAI, Groq, Paddle).",
+      "uLearn è gestito da Buenos Aires, in Argentina. Utilizzando il nostro servizio, i tuoi dati potrebbero essere trasferiti ed elaborati in paesi diversi dal tuo — inclusi gli Stati Uniti, dove operano i nostri provider terzi (Amazon Web Services, Google, Microsoft, OpenAI, Groq e il nostro fornitore di pagamenti).",
     s11Text2:
       "Questi trasferimenti avvengono solo nella misura necessaria per fornire il servizio. Facciamo affidamento sulla conformità dei nostri provider terzi con i framework di protezione dei dati applicabili.",
     s12Title: "12. Modifiche a Questa Informativa",
